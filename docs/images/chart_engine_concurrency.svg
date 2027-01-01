@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440" font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="410.0" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2937">并发任务数对总耗时的影响</text>
+<text x="410.0" y="52" text-anchor="middle" font-size="12" fill="#6B7280">4 × 16 MiB 文件 · 分块 1 MiB · 2 核容器实测</text>
+<line x1="78" y1="374.0" x2="630" y2="374.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="378.0" text-anchor="end" font-size="11" fill="#6B7280">0</text>
+<line x1="78" y1="299.0" x2="630" y2="299.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="303.0" text-anchor="end" font-size="11" fill="#6B7280">482</text>
+<line x1="78" y1="224.0" x2="630" y2="224.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="228.0" text-anchor="end" font-size="11" fill="#6B7280">965</text>
+<line x1="78" y1="149.0" x2="630" y2="149.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="153.0" text-anchor="end" font-size="11" fill="#6B7280">1447</text>
+<line x1="78" y1="74.0" x2="630" y2="74.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="78.0" text-anchor="end" font-size="11" fill="#6B7280">1930</text>
+<line x1="78" y1="74" x2="78" y2="374" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="78" y1="374" x2="630" y2="374" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="22" y="224.0" text-anchor="middle" font-size="12" fill="#6B7280" transform="rotate(-90 22 224.0)">总耗时 (ms)</text>
+<rect x="103.8" y="114.2" width="130.5" height="259.8" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="170.0" y="109.2" text-anchor="middle" font-size="10" fill="#1F2937">1671</text>
+<text x="170.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">1 个任务</text>
+<rect x="287.8" y="145.3" width="130.5" height="228.7" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="354.0" y="140.3" text-anchor="middle" font-size="10" fill="#1F2937">1471</text>
+<text x="354.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">2 个任务</text>
+<rect x="471.8" y="113.1" width="130.5" height="260.9" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="538.0" y="108.1" text-anchor="middle" font-size="10" fill="#1F2937">1678</text>
+<text x="538.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">4 个任务</text>
+<rect x="646" y="78" width="12" height="12" rx="3" fill="#0D9488"/>
+<text x="665" y="89" font-size="12" fill="#1F2937">总耗时 (ms)</text>
+</svg>

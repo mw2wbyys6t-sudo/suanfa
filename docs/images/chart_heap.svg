@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="410.0" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2937">二叉堆（优先队列）操作耗时 vs 规模</text>
+<text x="410.0" y="52" text-anchor="middle" font-size="12" fill="#6B7280">对数坐标 · 随机优先级 · 单线程实测</text>
+<line x1="78" y1="398.0" x2="630" y2="398.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="402.0" text-anchor="end" font-size="11" fill="#6B7280">1 ms</text>
+<line x1="78" y1="290.0" x2="630" y2="290.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="294.0" text-anchor="end" font-size="11" fill="#6B7280">10 ms</text>
+<line x1="78" y1="182.0" x2="630" y2="182.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="186.0" text-anchor="end" font-size="11" fill="#6B7280">100 ms</text>
+<line x1="78" y1="74.0" x2="630" y2="74.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="78.0" text-anchor="end" font-size="11" fill="#6B7280">1000 ms</text>
+<line x1="78.0" y1="74" x2="78.0" y2="398" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78.0" y="418" text-anchor="middle" font-size="11" fill="#6B7280">100,000</text>
+<line x1="630.0" y1="74" x2="630.0" y2="398" stroke="#E5E7EB" stroke-width="1"/>
+<text x="630.0" y="418" text-anchor="middle" font-size="11" fill="#6B7280">1,000,000</text>
+<line x1="78" y1="74" x2="78" y2="398" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="78" y1="398" x2="630" y2="398" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="354.0" y="442" text-anchor="middle" font-size="12" fill="#6B7280">元素个数 n</text>
+<text x="22" y="236.0" text-anchor="middle" font-size="12" fill="#6B7280" transform="rotate(-90 22 236.0)">总耗时 (ms)</text>
+<polyline points="78.0,312.8 630.0,204.0" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="78.0" cy="312.8" r="4" fill="#0D9488" stroke="#fff" stroke-width="1.5"/>
+<circle cx="630.0" cy="204.0" r="4" fill="#0D9488" stroke="#fff" stroke-width="1.5"/>
+<polyline points="78.0,217.1 630.0,95.4" fill="none" stroke="#0284C7" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="78.0" cy="217.1" r="4" fill="#0284C7" stroke="#fff" stroke-width="1.5"/>
+<circle cx="630.0" cy="95.4" r="4" fill="#0284C7" stroke="#fff" stroke-width="1.5"/>
+<polyline points="78.0,333.8 630.0,223.4" fill="none" stroke="#EA580C" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="78.0" cy="333.8" r="4" fill="#EA580C" stroke="#fff" stroke-width="1.5"/>
+<circle cx="630.0" cy="223.4" r="4" fill="#EA580C" stroke="#fff" stroke-width="1.5"/>
+<rect x="646" y="79" width="14" height="4" rx="2" fill="#0D9488"/>
+<text x="666" y="85" font-size="12" fill="#1F2937">push O(log n)</text>
+<rect x="646" y="103" width="14" height="4" rx="2" fill="#0284C7"/>
+<text x="666" y="109" font-size="12" fill="#1F2937">pop O(log n)</text>
+<rect x="646" y="127" width="14" height="4" rx="2" fill="#EA580C"/>
+<text x="666" y="133" font-size="12" fill="#1F2937">Floyd 建堆 O(n)</text>
+</svg>

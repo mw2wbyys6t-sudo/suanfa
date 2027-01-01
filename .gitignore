@@ -1,0 +1,14 @@
+# 构建产物
+build/
+build-*/
+cmake-build-*/
+compile_commands.json
+
+# 运行时数据（证书私钥、数据库、接收文件，禁止提交）
+*.nxpart
+identity.key
+nexus.db
+nexus.db-wal
+nexus.db-shm
+received/
+.uploads/

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440" font-family="Noto Sans CJK SC, Noto Sans SC, Microsoft YaHei, DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="410.0" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1F2937">应用层滑动窗口大小对吞吐的影响</text>
+<text x="410.0" y="52" text-anchor="middle" font-size="12" fill="#6B7280">32 MiB · 分块 256 KB · 在途未确认分块上限 · 实测</text>
+<line x1="78" y1="374.0" x2="630" y2="374.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="378.0" text-anchor="end" font-size="11" fill="#6B7280">0.0</text>
+<line x1="78" y1="299.0" x2="630" y2="299.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="303.0" text-anchor="end" font-size="11" fill="#6B7280">7.0</text>
+<line x1="78" y1="224.0" x2="630" y2="224.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="228.0" text-anchor="end" font-size="11" fill="#6B7280">14.1</text>
+<line x1="78" y1="149.0" x2="630" y2="149.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="153.0" text-anchor="end" font-size="11" fill="#6B7280">21.1</text>
+<line x1="78" y1="74.0" x2="630" y2="74.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="68" y="78.0" text-anchor="end" font-size="11" fill="#6B7280">28.2</text>
+<line x1="78" y1="74" x2="78" y2="374" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="78" y1="374" x2="630" y2="374" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="22" y="224.0" text-anchor="middle" font-size="12" fill="#6B7280" transform="rotate(-90 22 224.0)">吞吐 (MB/s)</text>
+<rect x="97.3" y="311.4" width="97.4" height="62.6" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="147.0" y="306.4" text-anchor="middle" font-size="10" fill="#1F2937">5.9</text>
+<text x="147.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">2 块</text>
+<rect x="235.3" y="255.3" width="97.4" height="118.7" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="285.0" y="250.3" text-anchor="middle" font-size="10" fill="#1F2937">11.1</text>
+<text x="285.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">4 块</text>
+<rect x="373.3" y="181.9" width="97.4" height="192.1" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="423.0" y="176.9" text-anchor="middle" font-size="10" fill="#1F2937">18.0</text>
+<text x="423.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">8 块</text>
+<rect x="511.3" y="113.1" width="97.4" height="260.9" rx="3" fill="#0D9488" opacity="0.88"/>
+<text x="561.0" y="108.1" text-anchor="middle" font-size="10" fill="#1F2937">24.5</text>
+<text x="561.0" y="394" text-anchor="middle" font-size="11.5" fill="#6B7280">32 块</text>
+<rect x="646" y="78" width="12" height="12" rx="3" fill="#0D9488"/>
+<text x="665" y="89" font-size="12" fill="#1F2937">吞吐 (MB/s)</text>
+</svg>

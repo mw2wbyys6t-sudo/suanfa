@@ -1,0 +1,121 @@
+NexusTransfer 算法基准测试（结果写入 /tmp/bench/bench_core.csv）
+
+=== 排序算法（耗时 ms · 比较次数 · 移动次数） ===
+算法         数据形态        n 耗时(ms) 比较次数 移动次数
+insertionSort  random         1000      2.285       253247       504510
+quickSort      random         1000      0.197        11646        16458
+mergeSort      random         1000      0.204        10416        19344
+insertionSort  random         5000     55.741      6265148     12520320
+quickSort      random         5000      1.117        69101        92824
+mergeSort      random         5000      1.220        59057       111864
+quickSort      random        20000      6.603       332037       455802
+mergeSort      random        20000      6.172       276277       528288
+quickSort      random       100000     32.672      1972444      2697014
+mergeSort      random       100000     34.675      1648347      3162654
+insertionSort  nearlySorted     1000      0.162        18375        34752
+quickSort      nearlySorted     1000      0.180        11827        17224
+mergeSort      nearlySorted     1000      0.087         5562        10628
+insertionSort  nearlySorted     5000      2.604       292747       575496
+quickSort      nearlySorted     5000      1.249        79150       118072
+mergeSort      nearlySorted     5000      0.660        39303        76482
+quickSort      nearlySorted    20000      5.542       368603       546656
+mergeSort      nearlySorted    20000      3.427       202423       391276
+quickSort      nearlySorted   100000     31.128      2069858      2961336
+mergeSort      nearlySorted   100000     20.995      1241552      2411670
+insertionSort  reverse        1000      4.354       499500       999000
+quickSort      reverse        1000      0.265        15926        26260
+mergeSort      reverse        1000      0.142        10363        26640
+insertionSort  reverse        5000    111.054     12497500     24995000
+quickSort      reverse        5000      2.633       152013       273776
+mergeSort      reverse        5000      0.684        44835       133920
+quickSort      reverse       20000     19.957      1138676      2146492
+mergeSort      reverse       20000      3.193       199343       615680
+quickSort      reverse      100000    219.489     12268459     23800048
+mergeSort      reverse      100000     19.617      1217007      3722048
+insertionSort  duplicates     1000      2.130       235545       469100
+quickSort      duplicates     1000      0.085         4037         5940
+mergeSort      duplicates     1000      0.161         9998        18700
+insertionSort  duplicates     5000     52.383      5958586     11907180
+quickSort      duplicates     5000      0.416        22923        35744
+mergeSort      duplicates     5000      1.015        57541       110876
+quickSort      duplicates    20000      1.354        69848        99554
+mergeSort      duplicates    20000      4.719       268986       522066
+quickSort      duplicates   100000      7.034       374943       549778
+mergeSort      duplicates   100000     28.775      1601700      3126268
+insertionSort  allEqual       1000      0.006          999            0
+quickSort      allEqual       1000      0.004         1003            0
+mergeSort      allEqual       1000      0.015          999            0
+insertionSort  allEqual       5000      0.027         4999            0
+quickSort      allEqual       5000      0.020         5003            0
+mergeSort      allEqual       5000      0.035         4999            0
+quickSort      allEqual      20000      0.080        20003            0
+mergeSort      allEqual      20000      0.133        19999            0
+quickSort      allEqual     100000      0.422       100003            0
+mergeSort      allEqual     100000      0.966        99999            0
+
+=== 查找算法（1000 次随机查询平均） ===
+算法                n 平均耗时(us) 平均比较次数 吞吐(查询/秒)
+linearSearch       1000         2.7262        508.1       366806
+binarySearch       1000         0.1724          9.0      5801373
+hashLookup         1000         0.1048          1.0      9544170
+linearSearch      10000        25.6391       5086.1        39003
+binarySearch      10000         0.2125         12.4      4706702
+hashLookup        10000         0.1684          1.0      5939900
+linearSearch     100000       252.1558      49596.1         3966
+binarySearch     100000         0.2718         15.7      3679758
+hashLookup       100000         0.3946          1.0      2534430
+linearSearch    1000000      2601.1577     502396.1          384
+binarySearch    1000000         0.4420         18.9      2262602
+hashLookup      1000000         0.6184          1.0      1617074
+
+=== 双向链表操作（n = 100000，单次操作平均耗时 ns） ===
+操作                 平均耗时(ns)
+pushBack                        36.49
+pushFront                       37.49
+removeFront/Back                28.79
+insert+remove@middle        136071.64
+findIf(full scan)           403042.00
+reverse(O(n))               340814.00
+
+=== 双向链表 vs 动态数组：随机下标插入（2000 次平均 ns） ===
+DoublyLinkedList             12948.22
+ArrayList                      797.17
+
+=== 队列与优先队列（总耗时 ms，单次操作 ns） ===
+链式队列        n=  100000  enqueue+dequeue:      5.92 ms  (59.2 ns/对)
+循环队列(4096)  n=  100000  enqueue+dequeue:      3.37 ms  (33.7 ns/对)
+链式队列        n= 1000000  enqueue+dequeue:     65.96 ms  (66.0 ns/对)
+循环队列(4096)  n= 1000000  enqueue+dequeue:     34.69 ms  (34.7 ns/对)
+优先队列 n=  100000  push:     6.15 ms  pop:    47.35 ms  Floyd建堆:     3.93 ms
+优先队列 n= 1000000  push:    62.63 ms  pop:   633.51 ms  Floyd建堆:    41.35 ms
+调度老化重建（1000 个待调度任务 × 1000 次 build）: 6.004 ms 总计，每次 0.0060 ms
+
+=== 文件目录多叉树（构建 / DFS / BFS / 统计 / 序列化） ===
+n=  10000  构建    2.271  DFS   0.485  BFS   0.731  大小统计   0.066  序列化  10.902  反序列化  15.022 ms  (总大小 40152651, 反序列化成功)
+n= 100000  构建   23.340  DFS   5.587  BFS   8.471  大小统计   1.266  序列化 167.390  反序列化 186.507 ms  (总大小 3401532651, 反序列化成功)
+
+=== Merkle 树（SHA-256 叶子，构建 / 证明验证） ===
+n=   1024  构建    0.937 ms  1000 次证明生成+验证    9.399 ms (9.40 us/次, 通过 1000)
+n=  16384  构建   14.923 ms  1000 次证明生成+验证   13.207 ms (13.21 us/次, 通过 1000)
+n= 131072  构建  122.554 ms  1000 次证明生成+验证   16.317 ms (16.32 us/次, 通过 1000)
+
+=== 哈希表（链地址法 + 质数桶） ===
+n=   10000  插入     2.60 ms (259.7 ns/op)  查找     1.07 ms (106.7 ns/op)  桶数 21911  装载因子 0.456  最长链 4  命中 10000
+n=  100000  插入    34.20 ms (342.0 ns/op)  查找    16.43 ms (164.3 ns/op)  桶数 175447  装载因子 0.570  最长链 6  命中 100000
+n= 1000000  插入   631.30 ms (631.3 ns/op)  查找   322.38 ms (322.4 ns/op)  桶数 1403641  装载因子 0.712  最长链 8  命中 1000000
+
+=== 位图（断点续传 1,000,000 分块） ===
+set 500000 位: 4.685 ms (9.4 ns/位)  count: 0.041 ms (500000)  firstClear: 0.0001 ms [1]  序列化 1.184 ms (125000 字节)
+
+=== 设备拓扑图（邻接表）BFS / DFS / Dijkstra（50 次平均 ms） ===
+V=  50 E=  187  BFS 0.0042 ms  DFS 0.0053 ms  Dijkstra 0.0073 ms  (可达 50/50)
+V= 200 E=  774  BFS 0.0170 ms  DFS 0.0218 ms  Dijkstra 0.0374 ms  (可达 50/50)
+V= 800 E= 3177  BFS 0.0785 ms  DFS 0.0876 ms  Dijkstra 0.1856 ms  (可达 50/50)
+
+=== SHA-256 吞吐（对不同分块大小，64 MiB 数据流式哈希） ===
+分块     64 KB: 整文件哈希+分块哈希 351.50 ms  吞吐 182.1 MB/s
+分块    256 KB: 整文件哈希+分块哈希 344.58 ms  吞吐 185.7 MB/s
+分块   1024 KB: 整文件哈希+分块哈希 345.04 ms  吞吐 185.5 MB/s
+分块   4096 KB: 整文件哈希+分块哈希 345.05 ms  吞吐 185.5 MB/s
+
+完成。
